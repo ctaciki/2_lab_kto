@@ -28,10 +28,6 @@ mvn spring-boot:run
 
 API будет доступно на `http://localhost:8080`.
 
-Настройки подключения можно переопределить переменными `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`.
-
-> Для учебного проекта используется `ddl-auto: update`. Для production лучше подключить Flyway или Liquibase и использовать `ddl-auto: validate`.
-
 ## API
 
 ### Создать заявку
@@ -114,6 +110,3 @@ curl "http://localhost:8080/api/tickets?page=0&size=10&status=OPEN"
 - `mapper` — преобразование Entity в DTO
 - `exception` — обработка ошибок
 
-## Ограничения MVP
-
-Авторизация и роли не реализованы: `createdBy` и `author` пока передаются в запросе. Для следующей версии стоит добавить Spring Security, пользователей и миграции Flyway.
